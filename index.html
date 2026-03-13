@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starter Community Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-brand" href="#">
+      <div class="dot"></div>
+      Starter Community Dashboard
+    </a>
+    <ul class="nav-links">
+      <li><a href="#examples">Examples</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#data">Data Sources</a></li>
+      <li><a href="#use-cases">Use Cases</a></li>
+    </ul>
+    <a href="#cta" class="nav-cta">Get Started</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge"><span></span> Place-Based Intelligence</div>
+    <h1>Community Insights,<br><em>Without the Complexity</em></h1>
+    <p>
+      A cost-effective, templated dashboard platform that gives place-based initiatives
+      instant access to a wealth of US public data — no data team required.
+    </p>
+    <div class="hero-actions">
+      <a href="#cta" class="btn-primary">Request Early Access</a>
+      <a href="#examples" class="btn-ghost">See Live Examples</a>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-value"><span>50+</span></div>
+      <div class="stat-label">Public Data Sources</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value"><span>10x</span></div>
+      <div class="stat-label">Cheaper than Custom Builds</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value"><span>48h</span></div>
+      <div class="stat-label">Setup to Live Dashboard</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value"><span>100%</span></div>
+      <div class="stat-label">Open Data, No Paywalls</div>
+    </div>
+  </div>
+
+  <!-- EXAMPLES -->
+  <section class="examples" id="examples">
+    <div class="container">
+      <div class="section-tag">Live Examples</div>
+      <h2 class="section-title">See it in action</h2>
+      <p class="section-sub">Real community dashboards built on this platform, drawing from public US data sources to tell the story of place.</p>
+      <div class="examples-grid">
+
+        <div class="example-card">
+          <div class="example-embed">
+            <iframe
+              src="https://commonpurpose.maps.arcgis.com/apps/dashboards/69b78ddf58194009b417f84f5dade7f5"
+              title="Common Purpose Community Dashboard 1"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+          <div class="example-body">
+            <div class="example-place">Common Purpose &mdash; Dashboard 1</div>
+            <h3>Place-Based Community Overview</h3>
+            <p>A snapshot of key community indicators drawn from census, health, and economic data — giving local leaders a single window into their area's conditions.</p>
+            <div class="example-tags">
+              <span class="tag">Health</span>
+              <span class="tag">Economy</span>
+              <span class="tag">Demographics</span>
+              <span class="tag">Housing</span>
+            </div>
+            <a href="https://commonpurpose.maps.arcgis.com/apps/dashboards/69b78ddf58194009b417f84f5dade7f5"
+               target="_blank" rel="noopener" class="btn-view">
+              Open Full Dashboard
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="example-card">
+          <div class="example-embed">
+            <iframe
+              src="https://commonpurpose.maps.arcgis.com/apps/dashboards/5bd1e9f354d9402f80c7e6bfa6b4aa88"
+              title="Common Purpose Community Dashboard 2"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+          <div class="example-body">
+            <div class="example-place">Common Purpose &mdash; Dashboard 2</div>
+            <h3>Economic Mobility &amp; Opportunity</h3>
+            <p>An in-depth view of economic opportunity metrics across a community — tracking income trends, employment access, and the conditions needed for residents to thrive.</p>
+            <div class="example-tags">
+              <span class="tag">Income</span>
+              <span class="tag">Employment</span>
+              <span class="tag">Mobility</span>
+              <span class="tag">Opportunity</span>
+            </div>
+            <a href="https://commonpurpose.maps.arcgis.com/apps/dashboards/5bd1e9f354d9402f80c7e6bfa6b4aa88"
+               target="_blank" rel="noopener" class="btn-view">
+              Open Full Dashboard
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">From zip code to dashboard<br>in four steps</h2>
+      <p class="section-sub">We handle the data pipeline, the normalisation, and the visualisation. You focus on your community.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Define Your Place</h3>
+          <p>Tell us your geography — a census tract, zip code, county, or city. We use it as the lens for every dataset we pull.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Choose Your Template</h3>
+          <p>Pick from a library of pre-built dashboard templates shaped around common place-based themes: health, economy, housing, and more.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Publish &amp; Share</h3>
+          <p>Your dashboard goes live with a shareable link. Embed it in your site, share with funders, or use it in community meetings.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Stay Current</h3>
+          <p>Data refreshes automatically as new releases come from official federal and state sources. No manual uploads. No stale figures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-tag">Features</div>
+      <h2 class="section-title">Everything an initiative needs,<br>nothing it doesn't</h2>
+      <p class="section-sub">Built lean so that small organisations can afford it, and powerful enough for serious evidence-based work.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#127968;</div>
+          <h3>Place-Based Filtering</h3>
+          <p>Every metric is automatically scoped to your defined geography, with comparisons against county, state, and national benchmarks.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128200;</div>
+          <h3>Pre-built Visualisations</h3>
+          <p>Charts, maps, and scorecards built for non-technical audiences. No configuration required — select a template and go live.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128260;</div>
+          <h3>Auto-refreshing Data</h3>
+          <p>Pipelines pull from official sources on their release schedules. Your dashboard always reflects the latest published data.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128279;</div>
+          <h3>Embeddable &amp; Shareable</h3>
+          <p>One-click public links and iframe embeds let you surface insights inside your own website, reports, or presentations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128196;</div>
+          <h3>Export-ready Reports</h3>
+          <p>Download a PDF snapshot of any view — formatted for grant applications, board papers, or community newsletters.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128100;</div>
+          <h3>Multi-user Access</h3>
+          <p>Invite team members and stakeholders to view or co-manage a dashboard without sharing login credentials.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA SOURCES -->
+  <section class="data-section" id="data">
+    <div class="container">
+      <div class="section-tag">Data Sources</div>
+      <h2 class="section-title">Powered by trusted US public data</h2>
+      <p class="section-sub">We aggregate and normalise from authoritative federal and state open data sources so you never have to track them down yourself.</p>
+      <div class="sources-grid">
+        <div class="source-pill">
+          <div class="source-icon">&#127981;</div>
+          <div class="source-name">US Census Bureau</div>
+          <div class="source-type">Demographics &amp; ACS</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#127973;</div>
+          <div class="source-name">CDC / PLACES</div>
+          <div class="source-type">Health Outcomes</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128218;</div>
+          <div class="source-name">NCES</div>
+          <div class="source-type">Education Data</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128188;</div>
+          <div class="source-name">BLS</div>
+          <div class="source-type">Employment &amp; Wages</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#127968;</div>
+          <div class="source-name">HUD</div>
+          <div class="source-type">Housing &amp; Affordability</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#127807;</div>
+          <div class="source-name">EPA</div>
+          <div class="source-type">Environment &amp; Air</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128268;</div>
+          <div class="source-name">FBI UCR</div>
+          <div class="source-type">Crime Statistics</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128652;</div>
+          <div class="source-name">DOT / BTS</div>
+          <div class="source-type">Transport Access</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128177;</div>
+          <div class="source-name">SBA</div>
+          <div class="source-type">Small Business</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#127758;</div>
+          <div class="source-name">Census TIGER</div>
+          <div class="source-type">Boundaries &amp; Maps</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128225;</div>
+          <div class="source-name">FCC</div>
+          <div class="source-type">Broadband Access</div>
+        </div>
+        <div class="source-pill">
+          <div class="source-icon">&#128202;</div>
+          <div class="source-name">USDA ERS</div>
+          <div class="source-type">Food &amp; Rural Economy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USE CASES -->
+  <section class="use-cases" id="use-cases">
+    <div class="container">
+      <div class="section-tag">Use Cases</div>
+      <h2 class="section-title">Built for the people doing<br>place-based work</h2>
+      <p class="section-sub">From small nonprofits to anchor institutions — if you need to understand and communicate local conditions, this is for you.</p>
+      <div class="cases-grid">
+        <div class="case-card">
+          <span class="case-label green">Nonprofit</span>
+          <h3>Community Organizations &amp; Nonprofits</h3>
+          <p>Demonstrate local need to funders with up-to-date evidence. Replace expensive bespoke research with a living dashboard that tells your area's story.</p>
+        </div>
+        <div class="case-card">
+          <span class="case-label gold">Public Sector</span>
+          <h3>Local Government &amp; Agencies</h3>
+          <p>Equip department teams and elected officials with accessible data insights without taxing your analytics staff.</p>
+        </div>
+        <div class="case-card">
+          <span class="case-label purple">Philanthropy</span>
+          <h3>Foundations &amp; Funders</h3>
+          <p>Standardise how grantees report on place conditions and track change over time across a portfolio of funded communities.</p>
+        </div>
+        <div class="case-card">
+          <span class="case-label orange">Revitalization</span>
+          <h3>Community Development Corps</h3>
+          <p>Track progress against long-term place outcomes. Show residents, partners, and investors how the neighborhood is changing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="section-tag">Early Access</div>
+      <h2 class="section-title">Ready to understand your place?</h2>
+      <p>Join the waitlist for early access. We're onboarding a small number of founding organizations to shape the product together.</p>
+      <div class="cta-actions">
+        <a href="mailto:hello@startercommunitydashboard.org" class="btn-gold">Request Early Access</a>
+        <a href="mailto:hello@startercommunitydashboard.org" class="btn-outline-white">Book a Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Starter Community Dashboard</div>
+    <p>Helping place-based initiatives tell their story with data.<br>
+    <a href="mailto:hello@startercommunitydashboard.org">hello@startercommunitydashboard.org</a></p>
+  </footer>
+
+</body>
+</html>

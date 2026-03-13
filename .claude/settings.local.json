@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:findingcommonpurpose.org)",
+      "WebFetch(domain:commonpurpose.maps.arcgis.com)",
+      "Bash(start C:/Users/charl/test-projects/index.html)"
+    ]
+  }
+}
